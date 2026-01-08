@@ -1,0 +1,124 @@
+html {
+    --verde: #c8fcc6;
+}
+
+body {
+    min-width: 600px;
+    margin: 0;
+}
+
+header {
+    background-color: var(--verde);
+    padding-left: 54px;
+}
+
+header h1 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+header h3 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.contatos {
+    display: flex;
+    justify-content: center;
+}
+
+.contatos-e {
+    width: 160px;
+    text-align: right;
+    padding-right: 32px;
+}
+
+.contatos-c img {
+    width: 100%;
+    margin-bottom: -25%;
+}
+
+.contatos-d {
+    width: 160px;
+    padding-left: 32px;
+}
+
+.detalhe {
+    height: fit-content;
+    min-width: 390px;
+    margin-top: 22px;
+    margin-left: 26px;
+    border-left-color: var(--verde);
+    border-left-width: 4px;
+    border-left-style: solid;
+    padding-left: 24px;
+}
+
+.detalhe h3 {
+    margin-top: 0;
+    margin-bottom: 0.8em;
+}
+
+.detalhe h4 {
+    margin-top: 0.5em;
+    margin-bottom: 0.2em;
+}
+
+.detalhe ul {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 16px;
+}
+
+.linha {
+    display: flex;
+}
+
+.profissao {
+    width: 33.333%;
+}
+
+.data {
+    width: 33.333%;
+    text-align: center;
+}
+
+.br {
+    height: 1em;
+}
+
+.coluna {
+    display: flex;
+    flex-direction: column;
+}
+
+.metade {
+    width: 50%;
+}
+
+.tab {
+    padding: 5ch;
+}
+
+.qr-e {
+    min-width: 250px;
+    margin-right: 32px;
+}
+
+.tipo {
+    height: 36px;
+    padding-top: 2px;
+}
+
+.item {
+    background-color: var(--verde);
+    height: fit-content;
+    margin-left: 5px;
+    margin-right: 5px;
+    border-radius: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
